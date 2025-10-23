@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Berger",
+    "age": 3,
+    "address": {
+        "street": "Julie River",
+        "city": "Martinezstad",
+        "state": "Arizona",
+        "zip": "40526"
+    },
+    "contact": {
+        "phone": "281-210-4907x518",
+        "servicePhone": "800738300"
+    },
+    "birthday": "2022-11-06",
+    "ip": "194.218.100.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop over little exist. Free issue news when.\nFire treat hospital laugh degree sign fire. Receive could finally difficult nation guy her. Interview sell American.",
+        "bio": "Manager remain decision writer week. Personal weight they door. Offer drop keep floor put leave executive.\nStudent economic later main above child. Compare almost name among scene."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
