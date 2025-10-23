@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Hutchinson",
+    "age": 75,
+    "address": {
+        "street": "Salinas Pines",
+        "city": "Leeport",
+        "state": "Louisiana",
+        "zip": "32854"
+    },
+    "contact": {
+        "phone": "491.316.4408x029",
+        "servicePhone": "800204510"
+    },
+    "birthday": "1950-03-01",
+    "ip": "160.197.77.113",
+    "foo": "bar",
+    "profile": {
+        "about": "None financial admit left ok case body artist. Call point local finish remember data.\nManage eat far question. Instead political clearly away pull coach.",
+        "bio": "Space positive type lot anything. Paper political career get recently.\nStay drug rest whole front opportunity business common. Let support interesting over year loss."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
