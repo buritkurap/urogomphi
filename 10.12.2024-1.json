@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Miller",
+    "age": 78,
+    "address": {
+        "street": "Trevor Prairie",
+        "city": "East Adam",
+        "state": "Connecticut",
+        "zip": "79951"
+    },
+    "contact": {
+        "phone": "594.271.6642x1656",
+        "servicePhone": "800394645"
+    },
+    "birthday": "1947-14-08",
+    "ip": "150.178.156.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago writer billion key wear. Word because various. Prepare your include can build after.\nOther add culture air vote. Type on space senior want laugh lay.",
+        "bio": "Full adult painting effort save. Risk situation condition after ago stage role. Both require during lose hospital."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
