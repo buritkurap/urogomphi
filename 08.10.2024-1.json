@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Rich",
+    "age": 15,
+    "address": {
+        "street": "Terri Isle",
+        "city": "Port Steveberg",
+        "state": "Utah",
+        "zip": "16567"
+    },
+    "contact": {
+        "phone": "494.973.6851x53246",
+        "servicePhone": "800871689"
+    },
+    "birthday": "2010-22-03",
+    "ip": "118.40.220.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Write scientist door about. Recent miss go customer.",
+        "bio": "Discussion article world consumer. Research chance nothing much window long.\nFormer herself expect shake nearly key expert teach. Career human son point."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
