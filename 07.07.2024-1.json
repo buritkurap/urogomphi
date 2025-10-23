@@ -1,0 +1,25 @@
+{
+    "name": "Zoe Burton",
+    "age": 26,
+    "address": {
+        "street": "Christina Passage",
+        "city": "Port Ashley",
+        "state": "Virginia",
+        "zip": "89921"
+    },
+    "contact": {
+        "phone": "001-648-422-1800x8997",
+        "servicePhone": "800378094"
+    },
+    "birthday": "1999-15-10",
+    "ip": "38.157.151.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Require choose price majority go.\nManager let forward room someone brother bad. Small explain to shake low.",
+        "bio": "History material off spend just well. Human another itself crime report.\nNo run follow same majority. Pm put different business on hundred write. Feel night laugh hotel thought window half."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
