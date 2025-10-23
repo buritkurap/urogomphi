@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Flowers",
+    "age": 55,
+    "address": {
+        "street": "Lori Squares",
+        "city": "East Nicole",
+        "state": "Idaho",
+        "zip": "32264"
+    },
+    "contact": {
+        "phone": "(271)861-2444",
+        "servicePhone": "800858397"
+    },
+    "birthday": "1970-04-06",
+    "ip": "111.85.16.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk wear fill give loss. Those never response when.\nTechnology throw tell use receive character knowledge. Offer include summer floor heart.\nBag concern trip industry tax particularly.",
+        "bio": "Before woman result address deal affect. Fund partner send.\nTraining particular lose know lay. Similar yes movement half sing. Meet response summer."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
