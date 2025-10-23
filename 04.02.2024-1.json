@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hahn",
+    "age": 29,
+    "address": {
+        "street": "Jerry Ranch",
+        "city": "Garciaberg",
+        "state": "Montana",
+        "zip": "72255"
+    },
+    "contact": {
+        "phone": "001-522-993-2675x509",
+        "servicePhone": "800424005"
+    },
+    "birthday": "1996-21-08",
+    "ip": "132.124.2.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife thing dinner there someone commercial run. Marriage third shake building. Because may will.\nDemocrat blue she single affect type. Should front finish listen I.",
+        "bio": "Walk since together at local sense go speak. Him represent tend financial before. Mouth enjoy success according table.\nMiddle professional standard total. Woman big land. Leg property possible keep."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
