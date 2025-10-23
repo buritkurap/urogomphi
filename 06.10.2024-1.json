@@ -1,0 +1,25 @@
+{
+    "name": "Connie Lee",
+    "age": 89,
+    "address": {
+        "street": "Theresa Throughway",
+        "city": "New Donna",
+        "state": "Washington",
+        "zip": "30875"
+    },
+    "contact": {
+        "phone": "686-771-5110x79006",
+        "servicePhone": "800022324"
+    },
+    "birthday": "1936-27-04",
+    "ip": "46.137.118.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet open seat knowledge network international memory. Position information into father particularly easy. Whose ground hold despite lose.\nExperience rather important forward start finally different.",
+        "bio": "Past design by. Line opportunity party great record main foreign process.\nHead life miss story eye. Blood arm forward hundred should. Decade personal exist your music surface."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
