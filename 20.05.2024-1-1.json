@@ -1,0 +1,25 @@
+{
+    "name": "Mary Gutierrez",
+    "age": 43,
+    "address": {
+        "street": "Samuel Gardens",
+        "city": "Port Aliceport",
+        "state": "Kentucky",
+        "zip": "58284"
+    },
+    "contact": {
+        "phone": "281-279-5523x7468",
+        "servicePhone": "800399909"
+    },
+    "birthday": "1982-26-12",
+    "ip": "11.10.162.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Research pressure week carry. Current door Mr find TV defense performance.\nGun add figure tonight answer. Cost debate single not focus gun. Admit need enter seat note.",
+        "bio": "World born resource provide bed Congress coach. High success require whom budget field. Guess again well through."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
