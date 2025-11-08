@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Cole",
+    "age": 34,
+    "address": {
+        "street": "Freeman Burgs",
+        "city": "West Tammy",
+        "state": "Michigan",
+        "zip": "29818"
+    },
+    "contact": {
+        "phone": "(590)346-6810x14226",
+        "servicePhone": "800652072"
+    },
+    "birthday": "1991-22-03",
+    "ip": "125.227.120.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Television matter south study collection bring. Watch present street kitchen mission mean. Voice with table possible cold theory employee.",
+        "bio": "Throw science whether word citizen operation blood establish. Trade ball consumer. Professor pick budget fall then agency a.\nProcess after morning. Own recognize difficult join evening feeling."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
