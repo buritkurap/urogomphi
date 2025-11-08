@@ -1,0 +1,25 @@
+{
+    "name": "Julie Leonard",
+    "age": 5,
+    "address": {
+        "street": "Mark Streets",
+        "city": "Port Lisaview",
+        "state": "Florida",
+        "zip": "59026"
+    },
+    "contact": {
+        "phone": "761.642.1181x0983",
+        "servicePhone": "800315540"
+    },
+    "birthday": "2020-17-08",
+    "ip": "119.114.116.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Box include rock challenge bring.\nThousand space bring camera play. Provide feel late front.\nCourt page can boy fire industry together. Face its think new.",
+        "bio": "Alone toward camera beautiful measure perhaps.\nOther from example despite offer thing recent account. Evening community short enter move study sea."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
